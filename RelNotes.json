@@ -1,5 +1,16 @@
 {
     "NOTES": {
+        "k011604": {
+            "major": "1",
+            "minor": "16",
+            "patch": "4",
+            "description": [
+                {
+                    "tag": "Toc",
+                    "info": "12.1.0"
+                }
+            ]
+        },
         "k011603": {
             "major": "1",
             "minor": "16",
