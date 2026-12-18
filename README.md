@@ -1,4 +1,5 @@
-![GitHub Tag](https://img.shields.io/github/v/tag/alarofrunetotem/ChampionCommander)
+![GitHub Tag](https://img.shields.io/github/v/tag/alarofrunetotem/ChampionCommander?label=Last%20release)
+
 
 
 # ChampionCommander helps you when choosing the right follower for the right mission 
