@@ -1,4 +1,5 @@
-![GitHub Tag](https://img.shields.io/github/v/tag/alarofrunetotem/ChampionCommander?label=Last%20release)
+![GitHub Tag](https://img.shields.io/github/v/tag/alarofrunetotem/ChampionCommander?label=Last%20release) ![GitHub Issues](https://img.shields.io/github/issues/alarofrunetotem/ChampionCommander)
+
 
 
 
